@@ -1,0 +1,7 @@
+{
+  "name": "Hải & Tuấn Wedding Invitation",
+  "description": "An elegant and interactive online wedding invitation featuring RSVP, guestbook, gift QR, and a beautiful photo gallery.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
